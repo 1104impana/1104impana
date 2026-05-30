@@ -1,6 +1,6 @@
 ## Hi there!
 
-I'm Impana, a Computer Science Student
+I'm Impana, a Computer Science Engineer
 <br>
 Currently learning and building projects in AI, web technologies, and data.
 
