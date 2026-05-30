@@ -1,5 +1,15 @@
-## Hi there 👋
+## Hi there!
 
+I'm Impana, a Computer Science Student
+<br>
+Currently learning and building projects in AI, web technologies, and data.
+
+**Tech:** Java, Python, JavaScript, React, SQL
+
+
+## Let's Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/impana-t)
+[![Medium](https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=medium)](https://medium.com/@impanat)
 <!--
 **1104impana/1104impana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
