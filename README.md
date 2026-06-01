@@ -8,7 +8,7 @@ Outside of coding, I enjoy art and writing.
 **Tech:** Java, Python, JavaScript, React, SQL
 
 
-## Let's Connect
+## Let's Connect!
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/impana-t)
 [![Medium](https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=medium)](https://medium.com/@impanat)
 <!--
