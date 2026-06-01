@@ -3,6 +3,7 @@
 I'm Impana, a Computer Science Engineer
 <br>
 Currently learning and building projects in AI, web technologies, and data.
+Outside of coding, I enjoy art and writing.
 
 **Tech:** Java, Python, JavaScript, React, SQL
 
